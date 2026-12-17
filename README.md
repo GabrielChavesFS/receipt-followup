@@ -31,11 +31,11 @@ Os valores abaixo são fictícios e vêm dos CSVs da demonstração.
 
 | Item | Caso | Decisão |
 | --- | --- | --- |
-| IT-101 | 20 expedidos, nenhum recebido | Cobrar saldo de 20 |
-| IT-102 | 12 expedidos, 5 recebidos, vínculo repetido | Consolidar a duplicata e cobrar saldo de 7 uma vez |
-| IT-103 | 10 expedidos e 10 recebidos | Encerrar a triagem sem cobrança |
-| IT-104 | Vínculo aponta para romaneio ausente | Encaminhar para revisão |
-| IT-105 | 8 expedidos e 3 recebidos | Cobrar saldo de 5 na Unidade Vale |
+| 68401 | 20 expedidos, nenhum recebido | Cobrar saldo de 20 |
+| 68402 | 12 expedidos, 5 recebidos, vínculo repetido | Consolidar a duplicata e cobrar saldo de 7 uma vez |
+| 68403 | 10 expedidos e 10 recebidos | Encerrar a triagem sem cobrança |
+| 68404 | Vínculo aponta para romaneio ausente | Encaminhar para revisão |
+| 68405 | 8 expedidos e 3 recebidos | Cobrar saldo de 5 na Unidade Vale |
 
 ## Prévia visual da cobrança
 
@@ -69,7 +69,7 @@ python -m unittest discover -s tests -v
 
 Abra o [HTML de exemplo](exemplos/cobranca.html) para conferir a evidência visual gerada pelo script abaixo.
 
-A evidência visual tem uma coleção sintética própria. Para regenerar o HTML, execute o comando abaixo na raiz do repositório.
+Os comandos anteriores executam ou testam a amostra simplificada. A evidência visual completa usa dados sintéticos próprios. Para regenerar o HTML da imagem, execute na raiz do repositório:
 
 ```sh
 python evidencia_email.py

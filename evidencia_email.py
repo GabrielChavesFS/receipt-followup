@@ -59,7 +59,7 @@ MATERIAIS = (
 def registros():
     return [
         (68320+i, "Geral" if i%3 else "Montagem eletromecânica", *MATERIAIS[i%len(MATERIAIS)],
-         12 + i%29, 4 + i%7 if i%5 == 1 else 0)
+         55 if i == 41 else 12 + i%29, 4 + i%7 if i%5 == 1 else 0)
         for i in range(132)
     ]
 
