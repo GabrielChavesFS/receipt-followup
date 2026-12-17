@@ -41,7 +41,9 @@ Os valores abaixo são fictícios e vêm dos CSVs da demonstração.
 
 A prévia reúne os itens aptos à cobrança por unidade. A lista de revisão aparece separadamente no terminal.
 
-![Prévia fictícia de cobrança com itens, romaneios e saldos por unidade](docs/cobranca.png)
+Prévia de cobrança com os três totais de recebimento e uma amostra de materiais e saldos por unidade de medida.
+
+![Prévia fictícia de cobrança com contagens de recebimento e amostra de materiais e saldos](docs/cobranca.png)
 
 ## Tecnologias e aplicações
 
@@ -65,4 +67,10 @@ python receipt_followup.py exemplos previa.html
 python -m unittest discover -s tests -v
 ```
 
-Abra o [HTML de exemplo](exemplos/cobranca.html) para conferir a mesma saída visual.
+Abra o [HTML de exemplo](exemplos/cobranca.html) para conferir a evidência visual gerada pelo script abaixo.
+
+A evidência visual tem uma coleção sintética própria. Para regenerar o HTML, execute o comando abaixo na raiz do repositório.
+
+```sh
+python evidencia_email.py
+```
